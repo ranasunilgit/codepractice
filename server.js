@@ -1,7 +1,8 @@
 const cluster = require('cluster');
 const os = require('os');   
 const numCPUs = os.cpus().length;
-
+// This example demonstrates a simple cluster setup in Node.js
+// where the master process forks worker processes equal to the number of CPU cores.
 console.log(`Number of CPUs is ${numCPUs}`);
 
 if (cluster.isMaster) {
